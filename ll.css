@@ -1,0 +1,15 @@
+h1 {
+    color: fuchsia;
+}
+body{
+    background-color: chartreuse;
+}
+
+p{
+    color: blueviolet;
+}
+
+mark {
+    color: darksalmon;
+    background-color: deeppink;
+}
